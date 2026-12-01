@@ -1,10 +1,12 @@
 # Moot-Court-McKenzie
-A McKenzie friend is a AI-sistant for self-represented litigants. We provide a proof-of-concept for moot-court using a friendly provider (vaquill.ai)
+
+A [McKenzie friend](https://en.wikipedia.org/wiki/McKenzie_friend) is a AI-sistant for self-represented [litigants](https://www.lawsociety.com.au/sites/default/files/2018-04/Guidelines%20for%20dealing%20with%20self-represented%20parties.pdf). We provide a proof-of-concept  (starting in anglo-saxon jurisdictions) for moot-court using a friendly provider (vaquill.ai)
+
 
 ## HOW2
 1. get an API key (one per sub-project) from
-   - vaquill.ai (provider [email](mailto:contact@vaquill.a))
-   - [TBA]
+   - vaquill.ai (provider [email](mailto:contact@vaquill.ai))
+   - \[TBA]
 2. for (l)extern projects, email contact linking back to the project description
 3. the common API key (never published for security reasons) is used for evaluation purposes
 4. to become a juror, each session requires a *sPARK* token or *VOLT* for just viewing (no questions)
