@@ -8,3 +8,12 @@
 3. Agent verification is based on (not zk-TLS) read access to a mailbox a/c
 4. Check to see whether sufficient credits for estimated duration (simulated run)
 5. Make sure interrogatories are bounded and read [documentation](https://www.vaquill.ai/docs) in case of technical fault
+
+Note that only US and India legislation is available at moment, otherwise try [WorldLII](https://www.worldlii.org/) which has 123 jurisdicitions at varying degrees of completeness.
+
+Other open-source tooling which may be useful for self-litigant:
+- [interrogatories](https://github.com/jordanteague/ROGbuster) used by professional lawyers to search for evidence;
+- expert [judgement](https://github.com/jordanteague/judgment-compiler) reusable checklist about a class of problems;
+- evidence provenance [TBA] 
+
+Judges are busy people and the point about the McKenzie friend is to reduce the friction/delay (without overstepping boundary of actual legal advice) between presentation of evidence leading to fact-finding and interpretation of the law that aligns with a shared worldview (not easy when dealing with highly emotive events).
